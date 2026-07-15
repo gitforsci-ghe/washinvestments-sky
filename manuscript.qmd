@@ -1,13 +1,13 @@
 ---
 title: WASH investments
 author:
-  - name: First Author
-    orcid: 0000-0000-0000-0000
+  - name: Ursa Bernardic
+    orcid: 0000-0000-0000-1234
     corresponding: true
     email: first@example.com
     affiliations:
       - name: My University
-  - name: Second Author
+  - name: Benjamin Ambuehl
     orcid: 0000-0000-0000-0000
     email: second@example.com
     affiliations:
