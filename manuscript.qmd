@@ -2,7 +2,7 @@
 title: WASH investments
 author:
   - name: Ursa Bernardic
-    orcid: 0000-0000-0000-0000
+    orcid: 0000-0000-0000-1234
     corresponding: true
     email: first@example.com
     affiliations:
